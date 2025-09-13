@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemáticas Andinas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body id="inicio">
+  <!-- Encabezado -->
+  <header>
+    <h1 class="titulo-principal">Matemáticas Andinas</h1>
+  </header>
+
+  <!-- Menú central de juegos -->
+  <main id="menu-juegos">
+  <div class="menu-item" >
+    <a href="{{ url_for('kipu') }}"><img src="{{ url_for('static', filename='images/logos/logouno.png') }}" alt="Juego 1"></a>
+  </div>
+  <div class="menu-item" onclick="alert('Juego en desarrollo')">
+    <a href="{{ url_for('yupana') }}"><img src="{{ url_for('static', filename='images/logos/logodos.png') }}" alt="Juego 2"></a>
+  </div>
+  <div class="menu-item" onclick="alert('Juego en desarrollo')">
+    <a href="{{ url_for('chacana') }}"><img src="{{ url_for('static', filename='images/logos/logotres.png') }}" alt="Juego 3"></a>
+  </div>
+</main>
+
+
+  <!-- Botones inferiores -->
+  <footer>
+    <button class="btn-primary" onclick="goToGame(1)">Jugar</button>
+    <button class="btn-primary" onclick="goToProfile()">Perfil</button>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
