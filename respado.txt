@@ -1,0 +1,35 @@
+<main class="menu-container" id="menu-juegos">
+    <div class="pergamino">
+      <h2>Selecciona un juego</h2>
+      <div class="opciones-juegos">
+        <div class="juego-opcion" data-juego="khipu">
+          <img src="{{ url_for('static', filename='images/logos/logouno.png') }}" alt="Khipu">
+          <p>Khipu</p>
+        </div>
+        <div class="juego-opcion" data-juego="yupana">
+          <img src="{{ url_for('static', filename='images/logos/logodos.png') }}" alt="Yupana">
+          <p>Yupana</p>
+        </div>
+        <div class="juego-opcion" data-juego="chacana">
+          <img src="{{ url_for('static', filename='images/logos/logotres.png') }}" alt="Chacana">
+          <p>Chacana</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+
+  <button id="btn-jugar" class="btn-primary" onclick="goToGame(1)">Jugar</button>
+
+    <main id="menu-juegos">
+  <div class="menu-item" >
+    <a href="{{ url_for('kipu') }}"><img src="{{ url_for('static', filename='images/logos/logouno.png') }}" alt="Juego 1"></a>
+  </div>
+  <div class="menu-item" onclick="alert('Juego en desarrollo')">
+    <a href="{{ url_for('yupana') }}"><img src="{{ url_for('static', filename='images/logos/logodos.png') }}" alt="Juego 2"></a>
+  </div>
+  <div class="menu-item" onclick="alert('Juego en desarrollo')">
+    <a href="{{ url_for('chacana') }}"><img src="{{ url_for('static', filename='images/logos/logotres.png') }}" alt="Juego 3"></a>
+  </div>
+</main>

@@ -2,25 +2,27 @@
 
 app = Flask(__name__)
 
-@app.route('/')
-def home():
-    return render_template('index.html')
+@app.route("/")
+def index():
+    return render_template("index.html")
 
-@app.route('/kipu')
+@app.route("/kipu")
 def kipu():
-    return render_template('kipu.html')
+    return render_template("kipu.html")
 
-@app.route('/yupana')
+@app.route("/yupana")
 def yupana():
-    return render_template('yupana.html')  # crea este archivo en templates
+    return render_template("yupana.html")
 
-@app.route('/chacana')
+@app.route("/chacana")
 def chacana():
-    return render_template('chacana.html')  # crea este archivo en templates
+    return render_template("chacana.html")
 
-@app.route('/perfil')
+@app.route("/perfil")
 def perfil():
-    return render_template('perfil.html')
+    return render_template("perfil.html")
 
-if __name__ == "__main__":
-    app.run(debug=True, port=8000)
+# Manejo de error 404 (página no encontrada)
+@app.errorhandler(404)
+def page_not_found(e):
+    return render_template("404.html"), 404
